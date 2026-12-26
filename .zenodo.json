@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "M&E Spreadsheet Templates",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Four Excel templates with built-in formulas for humanitarian monitoring: an indicator performance tracking table, a target setting and tracking tool with double-entry validation, a multi-site data quality assessment toolkit, and a monitoring plan with indicator definitions, activity tracker and feedback channels. Includes the Python script that generates them. Example content is fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "monitoring and evaluation",
+    "indicator tracking",
+    "data quality assessment",
+    "Excel templates",
+    "humanitarian programmes"
+  ]
+}
